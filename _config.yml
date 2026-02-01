@@ -1,0 +1,43 @@
+# AI峰哥部落格 - Jekyll 設定
+title: AI峰哥部落格
+description: 企業AI實戰培訓專家 | 400+ 企業合作 | 10,000+ 學員
+author: 黃敬峰（AI峰哥）
+email: nikeshoxmiles@gmail.com
+url: "https://huangchingfeng.github.io"
+baseurl: "/ai-fengge-blog"
+
+# 主題設定
+remote_theme: jekyll/minima
+
+# 建置設定
+markdown: kramdown
+highlighter: rouge
+permalink: /:title/
+
+# 外掛
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# 社群連結
+social:
+  facebook: aiteacher.afeng
+  linkedin: huangchingfeng
+
+# 預設值
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "AI峰哥"
+
+# 排除檔案
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
